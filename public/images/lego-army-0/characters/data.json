@@ -1,0 +1,20 @@
+{
+    "policist": {
+        "position": {
+            "x": 620,
+            "y": 320
+        }
+    },
+    "robot": {
+        "position": {
+            "x": 830,
+            "y": 390
+        }
+    },
+    "white-fighter": {
+        "position": {
+            "x": 110,
+            "y": 270
+        }
+    }
+}
