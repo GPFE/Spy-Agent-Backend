@@ -46,6 +46,6 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
 end
 
-gem "rack-cors", "~> 2.0"
+gem "rack-cors", "~> 3.0"
 gem 'active_model_serializers'
 gem "fastimage", "~> 2.4"
